@@ -8,27 +8,35 @@ Nearly five years in revenue and CRM operations, with 50+ CRMs audited, built an
 
 ## Results from client work
 
-- **Under 30 minutes** for a weekly executive report that used to take about a full day (78% less manual reporting)
-- **34% to under 10%** forecast variance, with $2.1M of phantom pipeline removed
-- **About 1,700 of 4,200** CRM records corrected or standardized in one audit
+- **34% to under 10%** forecast variance in 90 days, with $2.1M of phantom pipeline removed
+- **22% to 61%** quota attainment in 90 days, across a 12-person sales team
+- **62 to 21 days** sales cycle, with no new hires
+- **161 to 28 days** to catch a mismatch between what sales closed and what finance billed
+- **Under 30 minutes** for a weekly executive report that used to take about a full day
 
 ## Projects
 
 Every project here runs on synthetic data. Finished projects publish their measured results in the README.
 
-### Process and AI automation
-
-**[Revenue OS for Claude](https://github.com/FeyisayoDaisi/claude-revenue-os)**: a governed Claude rollout for a whole revenue team. Shared rules, repeatable numbers, a weekly brief that runs unattended, and an approval gate on CRM writes. 94.6% precision and recall on 57 labeled sample deals.
-
-**[WhatsApp Pipeline Capture](https://github.com/FeyisayoDaisi/revops-whatsapp-pipeline)**: builds the CRM from WhatsApp sales chats, tracks who promised what, and sends each rep a daily brief. Scoring chats before booking raised meeting show rate from 57.9% to 80.0% in the test window.
+**[See the full portfolio](https://claude.ai/artifact/YTfHUMKn3UgbYLCvEnXvHq)**
 
 ### Revenue operations
 
-**[Forecast Integrity System](https://github.com/FeyisayoDaisi/revops-forecast-integrity)**: audits a pipeline against its own stage rules, forecasts the quarter three ways, builds the weekly CRO review pack and runs a deal desk. Cleaning the pipeline first cut stage-weighted forecast error from 45.3% to 24.6%.
+**[Forecast Integrity System](https://github.com/FeyisayoDaisi/revops-forecast-integrity)**: audits a pipeline against its own stage rules, forecasts the quarter three ways, builds the weekly CRO review pack and runs a deal desk. Cleaning the pipeline first cut stage-weighted forecast error from 45.3% to 24.6%, and the deal desk caught 96% of pricing policy breaks.
 
-### AI evaluation
+**[Quote to Cash](https://github.com/FeyisayoDaisi/quote-to-cash)**: turns a signed quote into the right invoices, matches payments to them and drafts reminders. Matched 85% of payments with no person needed and put none on the wrong invoice.
 
-**[Forecast Reasoning Eval](https://github.com/FeyisayoDaisi/revops-forecast-reasoning-eval)** (in build): tests whether an AI's explanation of a forecast is correct, not just fluent. Twenty scenarios with answer keys, a four-part rubric, and human versus AI grader agreement.
+**[Lead Scoring and Routing](https://github.com/FeyisayoDaisi/revops-whatsapp-pipeline)**: builds the CRM from WhatsApp sales chats, finds where each lead came from and scores it before anyone books a meeting. Meeting show rate rose from 57.9% to 80.0% in the test window.
+
+### Process and AI automation
+
+**[Invoice Desk](https://github.com/FeyisayoDaisi/invoice-desk)**: reads supplier invoices, catches errors, duplicates and changed bank details, and holds each one for approval. The checks caught all 23 planted problems in 100 invoices, with no false alarms.
+
+**[Revenue OS for Claude](https://github.com/FeyisayoDaisi/claude-revenue-os)**: a governed Claude rollout for a whole revenue team. Shared rules, repeatable numbers, a weekly brief that runs unattended, and an approval gate on CRM writes. 94.6% precision and recall on 57 labeled sample deals.
+
+**[AI Setup Check](https://github.com/FeyisayoDaisi/ai-setup-check)**: tests the AI agents a business already runs, ranks what to fix, then shows whether the repair worked. It approved 3 of 600 bad repairs, against 410 when going by a higher score alone.
+
+**[Head of Staff](https://github.com/FeyisayoDaisi/head-of-staff)**: a Claude plugin that keeps one list of every promise made in messages, says what is late each morning and drafts the follow-up.
 
 ## How I work
 
